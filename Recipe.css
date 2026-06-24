@@ -1,0 +1,261 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #333;
+    font-family: Arial, sans-serif;
+    padding-bottom: 80px;
+}
+
+.navbar {
+    background-color: #e0e0e0;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: normal;
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+
+.search-bar-container {
+    display: inline-block;
+    vertical-align: middle;
+    width: 35%;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ababab;
+    background-color: #c4c4c4;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: inline-block;
+    vertical-align: middle;
+    width: 33%;
+    text-align: right;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 18px;
+}
+
+.nav-links a.active {
+    font-weight: bold;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #666;
+    font-size: 15px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.recipe-header {
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+.header-left {
+    display: inline-block;
+    vertical-align: top;
+    width: 70%;
+}
+
+.recipe-header h2 {
+    font-size: 38px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.recipe-description {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: 25px;
+    max-width: 600px;
+}
+
+.meta-metrics {
+    width: 100%;
+}
+
+.metric {
+    display: inline-block;
+    margin-right: 30px;
+    font-size: 15px;
+}
+
+.metric-label {
+    color: #777;
+}
+
+.metric-value {
+    font-weight: bold;
+}
+
+.price-badge {
+    display: inline-block;
+    vertical-align: top;
+    width: 25%;
+    margin-left: 4%;
+    background-color: #000;
+    color: #fff;
+    padding: 25px 0px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.price-badge p {
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.recipe-body-layout {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.recipe-image-holder {
+    display: inline-block;
+    vertical-align: top;
+    width: 340px;
+    height: 340px;
+    background-color: #dbdbdb;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.recipe-image-holder p {
+    margin-top: 155px;
+    font-size: 18px;
+    color: #333;
+}
+
+.recipe-image-holder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.recipe-content {
+    display: inline-block;
+    vertical-align: top;
+    width: 60%;
+    margin-left: 5%;
+}
+
+.recipe-content h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.ingredients-section {
+    margin-bottom: 35px;
+}
+
+.ingredients-list {
+    list-style-type: none;
+}
+
+.ingredients-list li {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #444;
+}
+
+.instructions-list {
+    padding-left: 20px;
+}
+
+.instructions-list li {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+    color: #333;
+}
+
+.section-divider {
+    border-top: 1px solid #ababab;
+    margin: 40px 0;
+    width: 100%;
+}
+
+.reviews-container h3 {
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.review-box {
+    border: 1px solid #ababab;
+    border-radius: 8px;
+    padding: 25px;
+    background-color: #fcfcfc;
+    max-width: 650px;
+}
+
+.review-title {
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.review-input {
+    width: 100%;
+    border: 1px solid #ababab;
+    border-radius: 6px;
+    padding: 12px;
+    font-size: 16px;
+    outline: none;
+    resize: none;
+    margin-bottom: 15px;
+}
+
+.btn-submit {
+    background-color: #dbdbdb;
+    color: #000;
+    border: 1px solid #999;
+    padding: 8px 24px;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+}

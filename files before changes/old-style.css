@@ -1,0 +1,216 @@
+/* Base Layout Resets */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #333;
+    font-family: Arial, sans-serif; /* Basic system font */
+    padding-bottom: 60px;
+}
+
+/* Navigation Header styling */
+.navbar {
+    background-color: #e0e0e0;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+    display: block;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: normal;
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+
+.search-bar-container {
+    display: inline-block;
+    vertical-align: middle;
+    width: 35%;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ababab;
+    background-color: #c4c4c4;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: inline-block;
+    vertical-align: middle;
+    width: 33%;
+    text-align: right;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 18px;
+}
+
+/* Main Workspace Framework */
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px;
+}
+
+/* Hero Intro Block styling */
+.hero-section {
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.hero-text {
+    display: inline-block;
+    vertical-align: top;
+    width: 45%;
+}
+
+.hero-text h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+.hero-text p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 35px;
+    line-height: 1.4;
+}
+
+.btn-get-started {
+    background-color: #000;
+    color: #fff;
+    padding: 14px 36px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.hero-image-placeholder {
+    display: inline-block;
+    vertical-align: top;
+    width: 50%;
+    margin-left: 4%;
+    background-color: #dbdbdb;
+    height: 300px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+
+.hero-image-placeholder p {
+    margin-top: 135px;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Split Main View styling */
+.content-layout {
+    width: 100%;
+    margin-top: 20px;
+}
+
+/* Sidebar Filters box */
+.sidebar-filters {
+    display: inline-block;
+    vertical-align: top;
+    width: 25%;
+    background-color: #ddfde6;
+    padding: 25px;
+    border: 2px solid #3b82f6;
+    border-radius: 6px;
+}
+
+.sidebar-filters h3 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.filter-group {
+    margin-bottom: 20px;
+}
+
+.filter-group h3 {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Recipe Grid Container */
+.recipe-grid {
+    display: inline-block;
+    vertical-align: top;
+    width: 70%;
+    margin-left: 4%;
+}
+
+/* Individual Recipe Cards styling */
+.recipe-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 31%;
+    margin-right: 2%;
+    margin-bottom: 30px;
+    background-color: #eaeaea;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+/* Fixes spacing issues on third items in a row */
+.recipe-card:nth-child(3n) {
+    margin-right: 0;
+}
+
+.card-image-placeholder {
+    background-color: #d1d1d1;
+    height: 160px;
+    text-align: center;
+}
+
+.card-image-placeholder p {
+    padding-top: 70px;
+    font-size: 16px;
+    color: #333;
+}
+
+.card-info-blank {
+    height: 65px;
+    background-color: #eaeaea;
+}

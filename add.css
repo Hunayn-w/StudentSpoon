@@ -1,0 +1,167 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fcfcfc;
+    color: #333;
+    font-family: Arial, sans-serif;
+    padding-bottom: 80px;
+}
+
+.navbar {
+    background-color: #e0e0e0;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: normal;
+    display: inline-block;
+    vertical-align: middle;
+    width: 30%;
+}
+
+.search-bar-container {
+    display: inline-block;
+    vertical-align: middle;
+    width: 35%;
+    position: relative;
+}
+
+.search-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ababab;
+    background-color: #c4c4c4;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-btn {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+.nav-links {
+    display: inline-block;
+    vertical-align: middle;
+    width: 33%;
+    text-align: right;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    margin-left: 25px;
+    font-size: 18px;
+}
+
+.nav-links a.active {
+    font-weight: bold;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+.back-link {
+    text-decoration: none;
+    color: #666;
+    font-size: 15px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.page-title {
+    font-size: 34px;
+    font-weight: normal;
+    margin-bottom: 30px;
+}
+
+.form-box {
+    border: 1px solid #cccccc;
+    border-radius: 12px;
+    padding: 35px;
+    background-color: #fcfcfc;
+    max-width: 750px;
+    width: 100%;
+}
+
+.form-box h3 {
+    font-size: 26px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.field-label {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ababab;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+}
+
+.form-row {
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.form-column {
+    display: inline-block;
+    vertical-align: top;
+    width: 48%;
+}
+
+.form-column:nth-child(2) {
+    margin-left: 4%;
+}
+
+.textarea-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ababab;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+}
+
+.btn-submit-form {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 12px 36px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 25px;
+    display: block;
+}
